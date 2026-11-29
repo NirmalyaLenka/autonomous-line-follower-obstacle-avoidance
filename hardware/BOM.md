@@ -8,7 +8,7 @@ code states them; everything else is marked **USER MUST VERIFY**.
 | ESP32 Dev Module | 1 | controller | Arduino IDE board "ESP32 Dev Module"; core 2.x or 3.x | uses the on-board BOOT button (GPIO0) and LED (GPIO2) |
 | TB6612FNG motor driver (breakout) | 1 | drives both motors | dual H-bridge; 3.3 V logic as used here | `STBY` wired to GPIO5 |
 | BO geared DC motor | 2 | differential drive | rated voltage and current: **USER MUST VERIFY** | one per side |
-| IR line sensor modules | 6 working (7 positions) | line detection | digital DO output; 3-pin modules with a pot; IR4 is a 4-pin module | IR1 (GPIO14) defective, not used; supply and DO level: **USER MUST VERIFY** |
+| IR line sensor modules | 6 working (7 positions) | line detection | digital DO output; 3-pin modules with a pot; IR4 is a 4-pin module | IR1 (GPIO14) is defective, but the sketch still samples it; see [`docs/CODE_VS_BRIEF_MISMATCHES.md`](../docs/CODE_VS_BRIEF_MISMATCHES.md) M1. Supply and DO level: **USER MUST VERIFY** |
 | VL53-series ToF sensor (breakout) | 1 | obstacle distance | VL53L0X-compatible interface, I2C | supply range and pull-ups: **USER MUST VERIFY** |
 | Battery | 1 | main power | 7.4 V nominal | capacity and discharge rating not specified |
 | "Total 360" buck converter | 1 | regulated low-voltage supply for ESP32 and sensors | output voltage and current rating: **USER MUST VERIFY** | set and measure the output before connecting the ESP32 |
